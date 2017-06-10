@@ -1,12 +1,13 @@
 
-## User
+## 
 
+## User
 
 ### Common Login
 
 [user.example.com/v1/login]()
 
-`Method` POST
+`Method` POST <br />
 
 Parameters	| Type		| Necessity	| Example	| Desc
 ---		| ---		| ---		| ---		| ---
@@ -21,6 +22,3 @@ keep		| Boolean	| false		| 0		| 是否需要保持登录状态
 	"crossDomain": ""
 }
 ```
-
-
-aaa
