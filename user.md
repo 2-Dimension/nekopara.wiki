@@ -1,6 +1,3 @@
-添加用户
+### 添加用户
 url:/v1/admin/user
-params:
-username
-password
-name
+params:username=username&password=password&name=name
